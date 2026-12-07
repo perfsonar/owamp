@@ -20,10 +20,6 @@
 //                This file contains the "default" implementation for
 //                the send and recv endpoints of an OWAMP test session.
 ///
-// pthread_tryjoin_np() is a GNU extension; _GNU_SOURCE must be
-// defined before any header is included for it to be declared.
-#define _GNU_SOURCE
-
 #include "owampP.h"
 
 #include <stdio.h>
