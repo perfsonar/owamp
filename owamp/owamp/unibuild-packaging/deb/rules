@@ -40,7 +40,6 @@ override_dh_auto_test:
 	-timeout --kill-after=30 600 dh_auto_test
 	-pkill -KILL -x owampd
 	-pkill -KILL -x twampd
-	-pkill -KILL -f unibuild-work/build
 endif
 
 override_dh_install:
