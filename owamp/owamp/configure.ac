@@ -160,6 +160,9 @@ AC_SEARCH_LIBS(gethostbyname, nsl)
 AC_SEARCH_LIBS(socketpair, socket)
 AC_SEARCH_LIBS(nanosleep, rt)
 AC_SEARCH_LIBS(ceil,m)
+# glibc < 2.34 (Ubuntu 20, Debian 11, EL8) keeps the pthread_*
+# functions used by owamp/endpoint.c in a separate libpthread.
+AC_SEARCH_LIBS(pthread_create, pthread)
 
 # musl and uClibc only have adjtimex
 AC_CHECK_FUNCS([memset socket bind connect getaddrinfo mergesort dirfd ntp_adjtime adjtimex])
